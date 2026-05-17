@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Standard Room",
+    "type": "Standard",
+    "price": 30000,
+    "available": true,
+    "rating": 4.2,
+    "capacity": 2,
+    "description": "Comfortable standard room with a queen bed and free wifi"
+  },
+  {
+    "id": 3,
+    "name": "Presidential Suite",
+    "type": "Presidential",
+    "price": 250000,
+    "available": true,
+    "rating": 5,
+    "capacity": 4,
+    "description": "Top floor presidential suite with private pool and butler service"
+  },
+  {
+    "id": 4,
+    "name": "Single Room",
+    "type": "Standard",
+    "price": 15000,
+    "available": true,
+    "rating": 4,
+    "capacity": 1,
+    "description": "Cozy single room perfect for solo travellers"
+  },
+  {
+    "id": 5,
+    "name": "Family Room",
+    "type": "Family",
+    "price": 55000,
+    "available": true,
+    "rating": 4.5,
+    "capacity": 6,
+    "description": "Spacious family room with two queen beds and a kitchenette"
+  },
+  {
+    "id": 6,
+    "name": "Honeymoon Suite",
+    "type": "Suite",
+    "price": 120000,
+    "available": true,
+    "rating": 4.9,
+    "capacity": 2,
+    "description": "Romantic suite with ocean view and jacuzzi"
+  }
+]

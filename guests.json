@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "iderima",
+    "email": "iderima@abuad.edu.ng",
+    "password": "5555",
+    "phone": "08012345678",
+    "nationality": "Nigerian"
+  },
+  {
+    "id": 2,
+    "name": "Favour",
+    "email": "favour@gmail.com",
+    "password": "555",
+    "phone": "08012345678",
+    "nationality": "Nigerian"
+  }
+]
